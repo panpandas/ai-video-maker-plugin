@@ -1,15 +1,15 @@
 # Validation record
 
-## Version 2.1.4, recorded on November 24, 2026
+## Version 2.1.5, recorded on December 21, 2026
 
-- The files in `skills/ai-video-maker/` were replaced with the official [v2.1.4 archive](https://aivideomaker.ai/skills/ai-video-maker-2.1.4.tgz), whose SHA-256 matched the [published checksum](https://aivideomaker.ai/skills/ai-video-maker-2.1.4.tgz.sha256). All 19 file hashes are in `provenance.json`.
+- The files in `skills/ai-video-maker/` were replaced with the official [v2.1.5 archive](https://aivideomaker.ai/skills/ai-video-maker-2.1.5.tgz), whose SHA-256 matched the [published checksum](https://aivideomaker.ai/skills/ai-video-maker-2.1.5.tgz.sha256). All 19 file hashes are in `provenance.json`.
 - The public checks below pass against this version.
-- `npx skills add` from a local clone of this version, run in a scratch folder, placed the skill under `.agents/skills/ai-video-maker` and `.claude/skills/ai-video-maker`, and with `-a openclaw -g` under `~/.openclaw/skills/ai-video-maker`. Installing from GitHub (`npx skills add panpandas/ai-video-maker-plugin`) is checked once this version is on the default branch.
+- Installing from GitHub (`npx skills add panpandas/ai-video-maker-plugin`) is checked once this version is on the default branch.
 - The paid-generation, Cursor and Claude Code records further down were made with earlier versions and were not repeated for this one.
 
 ## Public checks reviewers can reproduce
 
-These checks apply to the current version, 2.1.4. Run them from this repository's root with Node.js 20 or newer. They do not load credentials, run the skill, or call the API.
+These checks apply to the current version, 2.1.5. Run them from this repository's root with Node.js 20 or newer. They do not load credentials, run the skill, or call the API.
 
 Validate the manifest, skill frontmatter, and bundled source hashes:
 
@@ -21,7 +21,7 @@ import { createHash } from "node:crypto";
 
 const manifest = JSON.parse(await readFile(".cursor-plugin/plugin.json", "utf8"));
 assert.equal(manifest.name, "ai-video-maker");
-assert.equal(manifest.version, "2.1.4");
+assert.equal(manifest.version, "2.1.5");
 assert.match(manifest.name, /^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/);
 
 const skill = await readFile("skills/ai-video-maker/SKILL.md", "utf8");
@@ -31,10 +31,10 @@ assert.match(frontmatter[1], /^name: ai-video-maker$/m);
 assert.match(frontmatter[1], /^description: \S.+$/m);
 
 const provenance = JSON.parse(await readFile("provenance.json", "utf8"));
-assert.equal(provenance.skillVersion, "2.1.4");
+assert.equal(provenance.skillVersion, "2.1.5");
 assert.equal(
   provenance.archiveSha256,
-  "143b2a719de969e39d8f8de13d890a769b2ec26178a2a354a24d6125195036df",
+  "dde4c36f1ef6231beb2a614f6d9aa09249b035cc902cd562ef5b5cab9f9d4a29",
 );
 assert.equal(provenance.files.length, 19);
 for (const file of provenance.files) {

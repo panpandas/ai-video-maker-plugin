@@ -2,6 +2,8 @@
 
 Give Codex, Claude Code, or OpenClaw a guarded AI video workflow. The skill validates setup, quotes the exact API charge, obtains spending approval, creates a task with idempotency protection, polls safely, and returns the completed video URL.
 
+Start with a product photo, a one-sentence idea for a vertical clip, or an existing ad to compare two openings. Check each quote before choosing what to generate.
+
 MiniMax H3 supports text-to-video, image-to-video, start/end-frame guidance, and reference-guided generation with native audio controls. The skill also supports Seedance 2.0, Wan 3.0, and HappyHorse 1.1; see the included API reference.
 
 ## Publisher
@@ -14,7 +16,7 @@ MIT-0
 
 ## Requirements
 
-- Node.js 20 or newer to run the skill. Installing or updating it with the `skills` CLI (`npx skills add https://aivideomaker.ai/skills/ai-video-maker.tgz`) needs Node.js 22.20 or newer
+- Node.js 20 or newer to run the skill. Installing or updating it with the `skills` CLI (`npx skills add panpandas/ai-video-maker-plugin`) needs Node.js 22.20 or newer
 - A browser-approved connection started by `node "$SKILL_ROOT/scripts/connect.mjs"`, or `AIVIDEO_API_KEY` in the agent’s secret environment. The helper saves the key privately outside your project and verifies setup without spending credits. Hidden terminal key entry remains available with `--manual`.
 - An AI Video Maker account; the first API key includes 50 introductory API credits
 
@@ -85,4 +87,4 @@ Normalized results include `ok`, `status`, `taskId`, `credits`, `data`, `errorCo
 
 ## Skill Version
 
-2.1.4
+2.1.5

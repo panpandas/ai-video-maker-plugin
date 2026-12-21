@@ -31,7 +31,7 @@ For Claude Code, Codex and Cursor, add `-g` to install for your user instead of 
 **Official installer (alternative).** For Codex, Claude Code, and OpenClaw, AI Video Maker also publishes a versioned installer:
 
 ```sh
-curl -fsSL https://aivideomaker.ai/skills/install-2.1.4.mjs | node --input-type=module - claude   # or: codex | openclaw
+curl -fsSL https://aivideomaker.ai/skills/install-2.1.5.mjs | node --input-type=module - claude   # or: codex | openclaw
 ```
 
 **Cursor plugin.** This repo is also a Cursor plugin (`.cursor-plugin/plugin.json`). For local use, copy the repo into `~/.cursor/plugins/local/ai-video-maker/`, then run **Developer: Reload Window** and confirm the skill appears under **Customize**.
@@ -136,7 +136,7 @@ Exit codes: `0` success, `1` validation/API/job failure, `2` polling timeout wit
 
 ## Provenance and testing
 
-The files in `skills/ai-video-maker/` are copied byte-for-byte from the official [v2.1.4 archive](https://aivideomaker.ai/skills/ai-video-maker-2.1.4.tgz) and verified against its [published SHA-256](https://aivideomaker.ai/skills/ai-video-maker-2.1.4.tgz.sha256). File hashes are in [`provenance.json`](provenance.json). Validation scope, results, and checks you can reproduce yourself are in [TESTING.md](TESTING.md).
+The files in `skills/ai-video-maker/` are copied byte-for-byte from the official [v2.1.5 archive](https://aivideomaker.ai/skills/ai-video-maker-2.1.5.tgz) and verified against its [published SHA-256](https://aivideomaker.ai/skills/ai-video-maker-2.1.5.tgz.sha256). File hashes are in [`provenance.json`](provenance.json). Validation scope, results, and checks you can reproduce yourself are in [TESTING.md](TESTING.md).
 
 ## Links
 

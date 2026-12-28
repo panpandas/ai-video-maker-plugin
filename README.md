@@ -36,6 +36,20 @@ curl -fsSL https://aivideomaker.ai/skills/install-2.1.5.mjs | node --input-type=
 
 **Cursor plugin.** This repo is also a Cursor plugin (`.cursor-plugin/plugin.json`). For local use, copy the repo into `~/.cursor/plugins/local/ai-video-maker/`, then run **Developer: Reload Window** and confirm the skill appears under **Customize**.
 
+**GitHub Copilot CLI plugin.** The repo root is an [Agent Plugins](https://agent-plugins.org/specification) plugin (`plugin.json` and `mcp.json`), so Copilot CLI installs the skill and the hosted MCP server together:
+
+```sh
+copilot plugin install panpandas/ai-video-maker-plugin
+```
+
+**Gemini CLI extension.** `gemini-extension.json` adds the same skill and MCP server:
+
+```sh
+gemini extensions install https://github.com/panpandas/ai-video-maker-plugin
+```
+
+The MCP server signs you in through your browser with OAuth. It needs an AI Video Maker account, and generating a video spends prepaid credits.
+
 **ClawHub.** The skill is also listed on [ClawHub](https://clawhub.ai/husu/skills/ai-video-maker).
 
 You may need to start a new agent session before it picks up a newly installed skill.

@@ -1,7 +1,7 @@
 {
   "name": "ai-video-maker",
   "displayName": "AI Video Maker",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Make short AI videos from a prompt, an image or reference media. See the price first and approve a spending limit for each video.",
   "author": {
     "name": "AI Video Maker",
@@ -11,5 +11,10 @@
   "repository": "https://github.com/panpandas/ai-video-maker-plugin",
   "license": "MIT-0",
   "logo": "assets/logo.png",
+  "mcpServers": {
+    "ai-video-maker": {
+      "url": "https://aivideomaker.ai/api/mcp"
+    }
+  },
   "keywords": ["mcp", "video-generation", "text-to-video", "image-to-video"]
 }

@@ -1,5 +1,13 @@
 # Validation record
 
+## Plugin 2.3.0, recorded on December 28, 2026
+
+- Adds `plugin.json` (Agent Plugins 1.0.0) for GitHub Copilot and `gemini-extension.json` for Gemini CLI. `mcp.json` now declares its schema and transport, and the Cursor manifest names the same MCP server directly. The bundled skill is unchanged at 2.1.5.
+- The public checks below pass against this version.
+- Installed from a local copy in Copilot CLI 1.0.129: it reports one skill and the `ai-video-maker` HTTP server. The manifest, skill and install checks from the Awesome Copilot repository also pass.
+- Installed from a local copy in Gemini CLI 0.74.1: `gemini extensions validate` passes, and the skill and MCP server are listed.
+- Signing in and making a video were not tested in either client. Cursor was last tested with 2.2.0.
+
 ## Plugin 2.2.0, recorded on December 28, 2026
 
 - Adds the hosted MCP server (`mcp.json`), a logo and new listing text to the Cursor plugin. The bundled skill is unchanged at 2.1.5.
@@ -15,7 +23,7 @@
 
 ## Public checks reviewers can reproduce
 
-These checks apply to the current version: plugin 2.2.0 with skill 2.1.5. Run them from this repository's root with Node.js 20 or newer. They do not load credentials, run the skill, or call the API.
+These checks apply to the current version: plugin 2.3.0 with skill 2.1.5. Run them from this repository's root with Node.js 20 or newer. They do not load credentials, run the skill, or call the API.
 
 Validate the manifest, skill frontmatter, and bundled source hashes:
 
@@ -27,10 +35,17 @@ import { createHash } from "node:crypto";
 
 const manifest = JSON.parse(await readFile(".cursor-plugin/plugin.json", "utf8"));
 assert.equal(manifest.name, "ai-video-maker");
-assert.equal(manifest.version, "2.2.0");
+assert.equal(manifest.version, "2.3.0");
 
-const { mcpServers } = JSON.parse(await readFile("mcp.json", "utf8"));
-assert.equal(mcpServers["ai-video-maker"].url, "https://aivideomaker.ai/api/mcp");
+const endpoint = "https://aivideomaker.ai/api/mcp";
+assert.equal(manifest.mcpServers["ai-video-maker"].url, endpoint);
+for (const file of ["plugin.json", "gemini-extension.json", "package.json"]) {
+  assert.equal(JSON.parse(await readFile(file, "utf8")).version, manifest.version, file);
+}
+const mcp = JSON.parse(await readFile("mcp.json", "utf8"));
+assert.equal(mcp.mcpServers["ai-video-maker"].url, endpoint);
+const gemini = JSON.parse(await readFile("gemini-extension.json", "utf8"));
+assert.equal(gemini.mcpServers["ai-video-maker"].url, endpoint);
 await readFile(manifest.logo);
 assert.match(manifest.name, /^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/);
 

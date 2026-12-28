@@ -1,0 +1,11 @@
+{
+  "name": "ai-video-maker",
+  "version": "2.3.0",
+  "description": "Make short AI videos from a prompt, an image or reference media. See the price first and approve a spending limit for each video.",
+  "mcpServers": {
+    "ai-video-maker": {
+      "url": "https://aivideomaker.ai/api/mcp",
+      "type": "http"
+    }
+  }
+}

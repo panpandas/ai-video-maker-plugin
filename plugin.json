@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-video-maker",
+  "version": "2.3.0",
+  "description": "Make short AI videos from a prompt, an image or reference media. See the price first and approve a spending limit for each video.",
+  "author": {
+    "name": "AI Video Maker",
+    "email": "support@aivideomaker.ai",
+    "url": "https://aivideomaker.ai"
+  },
+  "homepage": "https://aivideomaker.ai/docs/api/mcp",
+  "repository": "https://github.com/panpandas/ai-video-maker-plugin",
+  "license": "MIT-0",
+  "keywords": [
+    "mcp",
+    "video-generation",
+    "text-to-video",
+    "image-to-video"
+  ]
+}

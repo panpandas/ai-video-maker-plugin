@@ -1,5 +1,11 @@
 # Validation record
 
+## Plugin 2.2.0, recorded on December 28, 2026
+
+- Adds the hosted MCP server (`mcp.json`), a logo and new listing text to the Cursor plugin. The bundled skill is unchanged at 2.1.5.
+- The public checks below pass against this version.
+- Loading the plugin in Cursor has not been checked for this version yet.
+
 ## Version 2.1.5, recorded on December 21, 2026
 
 - The files in `skills/ai-video-maker/` were replaced with the official [v2.1.5 archive](https://aivideomaker.ai/skills/ai-video-maker-2.1.5.tgz), whose SHA-256 matched the [published checksum](https://aivideomaker.ai/skills/ai-video-maker-2.1.5.tgz.sha256). All 19 file hashes are in `provenance.json`.
@@ -9,7 +15,7 @@
 
 ## Public checks reviewers can reproduce
 
-These checks apply to the current version, 2.1.5. Run them from this repository's root with Node.js 20 or newer. They do not load credentials, run the skill, or call the API.
+These checks apply to the current version: plugin 2.2.0 with skill 2.1.5. Run them from this repository's root with Node.js 20 or newer. They do not load credentials, run the skill, or call the API.
 
 Validate the manifest, skill frontmatter, and bundled source hashes:
 
@@ -21,7 +27,11 @@ import { createHash } from "node:crypto";
 
 const manifest = JSON.parse(await readFile(".cursor-plugin/plugin.json", "utf8"));
 assert.equal(manifest.name, "ai-video-maker");
-assert.equal(manifest.version, "2.1.5");
+assert.equal(manifest.version, "2.2.0");
+
+const { mcpServers } = JSON.parse(await readFile("mcp.json", "utf8"));
+assert.equal(mcpServers["ai-video-maker"].url, "https://aivideomaker.ai/api/mcp");
+await readFile(manifest.logo);
 assert.match(manifest.name, /^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$/);
 
 const skill = await readFile("skills/ai-video-maker/SKILL.md", "utf8");

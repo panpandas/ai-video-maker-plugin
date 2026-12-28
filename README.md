@@ -144,6 +144,8 @@ The files in `skills/ai-video-maker/` are copied byte-for-byte from the official
 - [Agent setup instructions (skill.md)](https://aivideomaker.ai/skill.md)
 - [API quickstart](https://aivideomaker.ai/docs/api/quickstart)
 - [ClawHub listing](https://clawhub.ai/husu/skills/ai-video-maker)
+- [Terms of Service](https://aivideomaker.ai/terms)
+- [Privacy Policy](https://aivideomaker.ai/privacy)
 - Support: support@aivideomaker.ai
 
 ## License

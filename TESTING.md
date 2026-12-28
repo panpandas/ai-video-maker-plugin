@@ -4,7 +4,7 @@
 
 - Adds the hosted MCP server (`mcp.json`), a logo and new listing text to the Cursor plugin. The bundled skill is unchanged at 2.1.5.
 - The public checks below pass against this version.
-- Loading the plugin in Cursor has not been checked for this version yet.
+- Checked in Cursor from the documented local path: the plugin, the skill and the MCP server load, browser sign-in connects with 8 tools, and a live quote returns 15 credits for a 5-second 720p Turbo video. No video was generated.
 
 ## Version 2.1.5, recorded on December 21, 2026
 

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ai-video-maker": {
+      "url": "https://aivideomaker.ai/api/mcp"
+    }
+  }
+}

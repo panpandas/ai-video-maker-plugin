@@ -1,13 +1,15 @@
 {
   "name": "ai-video-maker",
-  "version": "2.1.5",
-  "description": "Quote and generate AI videos safely from text, images, frames, or references.",
+  "displayName": "AI Video Maker",
+  "version": "2.2.0",
+  "description": "Make short AI videos from a prompt, an image or reference media. See the price first and approve a spending limit for each video.",
   "author": {
     "name": "AI Video Maker",
     "email": "support@aivideomaker.ai"
   },
-  "homepage": "https://aivideomaker.ai/skill",
+  "homepage": "https://aivideomaker.ai/docs/api/mcp",
   "repository": "https://github.com/panpandas/ai-video-maker-plugin",
   "license": "MIT-0",
-  "keywords": ["video-generation", "marketing", "automation"]
+  "logo": "assets/logo.png",
+  "keywords": ["mcp", "video-generation", "text-to-video", "image-to-video"]
 }

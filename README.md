@@ -13,6 +13,8 @@ npx skills add panpandas/ai-video-maker-plugin
 
 Free to install · Node.js 22.20+ for `npx skills` · 5-second 720p clip = 15 credits ($0.15) · 50 free credits on your first API key · no subscription
 
+Prefer the browser? Make free 5-second MiniMax H3 videos with sound at https://aivideomaker.ai/minimax-h3 (sign-in required, 0 credits per video, lower-priority queue).
+
 ---
 
 ## Install
